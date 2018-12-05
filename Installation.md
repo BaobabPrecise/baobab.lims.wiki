@@ -121,6 +121,10 @@ Add this line to `[versions]` section:
 ```
 collective.fingerpointing = 1.8
 ```
-Now save the file.
+Now save the file `buildout.cfg`.  
+Open this file `zopetoolkit-1-0-8-ztk-versions.cfg` and change this line as below and then save it:
+```
+zc.lockfile = 1.4
+```
 
 ### Download Source Code
