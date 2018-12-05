@@ -132,7 +132,13 @@ Now `cd` into the `src` directory in `zeocluster` and run these `git clone` comm
 ```
 cd src
 sudo -u plone_buildout git clone https://github.com/BaobabLims/bika.lims.git
-sudo -u plone_buildout git clone https://github.com/**BaobabPrecise**/baobab.lims.git
+sudo -u plone_buildout git clone https://github.com/BaobabPrecise/baobab.lims.git
 sudo -u plone_buildout git clone https://github.com/BaobabLims/graphite.theme.git
+```
+**Note:** The baobab.lims should be cloned from https://github.com/**BaobabPrecise**/baobab.lims.git .
 
+### Run buildout to compile source code and install dependencies
+Run `bin/buildout`. Buildout will download and install all the declared dependencies.
+```
+sudo -u plone_buildout bin/buildout
 ```
