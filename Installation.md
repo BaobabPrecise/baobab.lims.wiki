@@ -19,7 +19,7 @@ sudo apt-get install libxml2-dev libxslt1-dev
 * If you cannot install libssl1.0-dev package by default, then you can try to run this command without it:\
 `sudo apt-get install zlib1g-dev libssl-dev libexpat1-dev libxslt1.1`
 
-In Ubuntu 16.04 LTS x64 system, you can re-run these commands above to confirm the installed packages:\
+In Ubuntu 16.04 LTS x64 system, you can re-run these commands above to confirm the installed packages:
 > build-essential is already the newest version (12.1ubuntu2).\
 > gcc is already the newest version (4:5.3.1-1ubuntu1).\
 > libffi-dev is already the newest version (3.2.1-4).\
@@ -61,4 +61,29 @@ sudo ./install.sh --target=/usr/local/Plone --build-python zeo
 where `--target` is the parameter used to specify the path to the installation folder, `--build-python` to add and build Python package in your system, this is optional if Python already exist and finally `zeo` is the option to install Plone as a Client-Server application. Plone requires Python2.7 to work. Run `./install.sh --help` to get the full list of the available parameters and their meaning.
 
 ### Install Baobab LIMS
+
+In the new folder created `/usr/local/Plone` exists another folder named `zeocluster`. This folder contains `buildout.cfg` configuration file. Find in the configuration file, the section starting with `eggs=`, and add `baobab.lims` and `bika.lims` to the existing entries. Bika LIMS is a dependency that Baobab LIMS needs to function. Some of modules in Baobab LIMS reference modules in Bika LIMS. Here the `collective.fingerpointing` package is added for the audit log feature.
+```
+eggs =
+    Plone
+    Pillow
+    bika.lims
+    baobab.lims
+    graphite.theme
+    collective.fingerpointing
+```
+Add to the section `develop =` the path to your version of Baobab LIMS and BIKA LIMS that should be already downloaded into your local machine. By convention it is preferable to put the source code in `zeocluster/src` of your Plone installation folder.
+```
+develop =
+    src/bika.lims
+    src/baobab.lims
+    src/graphite.theme     
+```
+Update the initial password for `admin` account by replacing 'xxxxxx' with your own password if you want:\
+`user=admin:xxxxxx`
+
+Add the following line to the buildout file. add it in the buildout section: index = https://pypi.python.org/simple/ because of the below warning.
+> Warning:
+> If you encounter the packages not found issue, add the following line, issue related to this: 
+> https://github.com/BaobabLims/baobab.lims/issues/55
 
