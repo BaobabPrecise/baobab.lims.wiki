@@ -12,9 +12,9 @@ sudo apt-get install zlib1g-dev libssl-dev libexpat1-dev libxslt1.1 libssl1.0-de
 sudo apt-get install gnuplot libcairo2 libpango1.0-0 libgdk-pixbuf2.0-0
 sudo apt-get install libxml2-dev libxslt1-dev
 ```
-
+**Note:**
 * If you cannot install zlib1g-dev package, you can try to run this command:\
-`sudo apt install zlib1g=1:1.2.8.dfsg-2ubuntu4`
+`sudo apt-get install zlib1g=1:1.2.8.dfsg-2ubuntu4`
 
 * If you cannot install libssl1.0-dev package by default, then you can try to run this command without it:\
 `sudo apt-get install zlib1g-dev libssl-dev libexpat1-dev libxslt1.1`
