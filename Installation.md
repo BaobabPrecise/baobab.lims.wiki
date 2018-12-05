@@ -42,3 +42,15 @@ In Ubuntu 16.04 LTS x64 system, you can re-run these commands above to confirm t
 > libxslt1-dev is already the newest version (1.1.28-2.1ubuntu0.1).\
 
 ### Download Plone 4.3 Unified Installer
+The product Baobab LIMS is implemented and tested with Plone 4.3.11, a version released in 2016-09-12. You can download Plone 4.3.x by visiting the [Plone site](https://plone.org/download). Select and click on the Unified installer of your choice or use `wget` command line in your terminal with the path to the Plone version to install. Only Plone 4.3.11 can be used. Version 5 is available but will not work.
+```
+wget --no-check-certificate https://launchpad.net/plone/4.3/4.3.11/+download/Plone-4.3.11-r1-UnifiedInstaller.tgz
+```
+Depending in the option used for the download, the installer would be in the /home/<username>/ directory if this `wget` command has been done from your home directory. 
+
+### Install Plone
+To continue the installation, in your terminal change directory into the folder containing the downloaded file then run the following command line to unpack the archive file.
+```
+tar -xf Plone-4.3.11-r1-UnifiedInstaller.tgz
+cd Plone-4.3.11-r1-UnifiedInstaller
+```
