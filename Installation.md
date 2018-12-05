@@ -100,7 +100,7 @@ zeo-address = ${zeoserver:zeo-address}
 http-address = 8081
 zope-conf-additional +=
     <product-config collective.fingerpointing>
-        audit-log ${buildout:directory}/var/client1/audit.log
+        audit-log ${buildout:directory}/var/client1/audit1.log
         audit-log-max-size 10485760
         audit-log-old-files 300
     </product-config>
@@ -112,7 +112,7 @@ zeo-address = ${zeoserver:zeo-address}
 http-address = 8082
 zope-conf-additional +=
     <product-config collective.fingerpointing>
-        audit-log ${buildout:directory}/var/client2/audit.log
+        audit-log ${buildout:directory}/var/client2/audit2.log
         audit-log-max-size 10485760
         audit-log-old-files 300
     </product-config>
@@ -128,3 +128,11 @@ zc.lockfile = 1.4
 ```
 
 ### Download Source Code
+Now `cd` into the `src` directory in `zeocluster` and run these `git clone` commands from there:
+```
+cd src
+sudo -u plone_buildout git clone https://github.com/BaobabLims/bika.lims.git
+sudo -u plone_buildout git clone https://github.com/**BaobabPrecise**/baobab.lims.git
+sudo -u plone_buildout git clone https://github.com/BaobabLims/graphite.theme.git
+
+```
