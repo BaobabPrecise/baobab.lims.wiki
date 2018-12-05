@@ -82,12 +82,12 @@ develop =
 Update the initial password for `admin` account by replacing 'xxxxxx' with your own password if you want:\
 `user=admin:xxxxxx`
 
-Add the following line to the buildout file. add it in the buildout section: index = https://pypi.python.org/simple/ because of the below warning.
+Add the following line to the buildout file. add it in the `[buildout]` section: index = https://pypi.python.org/simple/ because of the below warning.
 > Warning:
 > If you encounter the packages not found issue, add the following line, issue related to this: 
 > https://github.com/BaobabLims/baobab.lims/issues/55
 
-Add this line in the [buildout] section right before `extends =`:\
+Add this line in the `[buildout]` section right before `extends =`:
 ```
 index = https://pypi.python.org/simple/
 ```
@@ -121,6 +121,6 @@ Add this line to `[versions]` section:
 ```
 collective.fingerpointing = 1.8
 ```
-Now save the file.\
+Now save the file.
 
 ### Download Source Code
