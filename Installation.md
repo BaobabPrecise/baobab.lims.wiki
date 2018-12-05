@@ -14,10 +14,10 @@ sudo apt-get install libxml2-dev libxslt1-dev
 ```
 
 * If you cannot install zlib1g-dev package, you can try to run this command:\
-`sudo apt install zlib1g=1:1.2.8.dfsg-2ubuntu4`\
+`sudo apt install zlib1g=1:1.2.8.dfsg-2ubuntu4`
 
 * If you cannot install libssl1.0-dev package by default, then you can try to run this command without it:\
-`sudo apt-get install zlib1g-dev libssl-dev libexpat1-dev libxslt1.1`\
+`sudo apt-get install zlib1g-dev libssl-dev libexpat1-dev libxslt1.1`
 
 In Ubuntu 16.04 LTS x64 system, you can re-run these commands above to confirm the installed packages:\
 > build-essential is already the newest version (12.1ubuntu2).\
