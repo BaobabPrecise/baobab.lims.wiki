@@ -87,3 +87,40 @@ Add the following line to the buildout file. add it in the buildout section: ind
 > If you encounter the packages not found issue, add the following line, issue related to this: 
 > https://github.com/BaobabLims/baobab.lims/issues/55
 
+Add this line in the [buildout] section right before `extends =`:\
+```
+index = https://pypi.python.org/simple/
+```
+Update `[client1]` and `[client2]` sections as below and change the port number if you want (e.g. 8081 or 8082):
+```
+[client1]
+<= client_base
+recipe = plone.recipe.zope2instance
+zeo-address = ${zeoserver:zeo-address}
+http-address = 8081
+zope-conf-additional +=
+    <product-config collective.fingerpointing>
+        audit-log ${buildout:directory}/var/client1/audit.log
+        audit-log-max-size 10485760
+        audit-log-old-files 300
+    </product-config>
+
+[client2]
+<= client_base
+recipe = plone.recipe.zope2instance
+zeo-address = ${zeoserver:zeo-address}
+http-address = 8082
+zope-conf-additional +=
+    <product-config collective.fingerpointing>
+        audit-log ${buildout:directory}/var/client2/audit.log
+        audit-log-max-size 10485760
+        audit-log-old-files 300
+    </product-config>
+```
+Add this line to `[versions]` section:
+```
+collective.fingerpointing = 1.8
+```
+Now save the file.\
+
+### Download Source Code
