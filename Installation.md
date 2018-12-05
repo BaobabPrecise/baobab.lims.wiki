@@ -63,7 +63,11 @@ where `--target` is the parameter used to specify the path to the installation f
 ### Install Baobab LIMS
 **1) Edit buildout.cfg**  
 
-In the new folder created `/usr/local/Plone` exists another folder named `zeocluster`. This folder contains `buildout.cfg` configuration file. Find in the configuration file, the section starting with `eggs=`, and add `baobab.lims` and `bika.lims` to the existing entries. Bika LIMS is a dependency that Baobab LIMS needs to function. Some of modules in Baobab LIMS reference modules in Bika LIMS. Here the `collective.fingerpointing` package is added for the audit log feature.
+In the new folder created `/usr/local/Plone` exists another folder named `zeocluster`. Move to this folder by running this `cd /usr/local/Plone/zeocluster`.  This folder contains `buildout.cfg` configuration file. You can edit it by running `nano`:
+```
+sudo nano buildout.cfg
+```
+Find in the configuration file, the section starting with `eggs=`, and add `baobab.lims` and `bika.lims` to the existing entries. Bika LIMS is a dependency that Baobab LIMS needs to function. Some of modules in Baobab LIMS reference modules in Bika LIMS. Here the `collective.fingerpointing` package is also added for the audit log feature.
 ```
 eggs =
     Plone
@@ -132,7 +136,7 @@ zc.lockfile = 1.4
 ```
 
 **3) Download source code using `git clone`**  
-Now `cd` into the `src` directory in `zeocluster` and run these `git clone` commands from there:
+Now move into the `src` directory in `zeocluster` and run these `git clone` commands from there:
 ```
 cd src
 sudo -u plone_buildout git clone https://github.com/BaobabLims/bika.lims.git
@@ -142,13 +146,14 @@ sudo -u plone_buildout git clone https://github.com/BaobabLims/graphite.theme.gi
 **Note:** The baobab.lims should be cloned from https://github.com/**BaobabPrecise**/baobab.lims.git .
 
 **4) Run buildout to compile source code and install dependencies**  
-Run `bin/buildout`. Buildout will download and install all the declared dependencies.
+Move back to the `zeocluster` folder, and run `bin/buildout`. Buildout will download and install all the declared dependencies.
 ```
+cd ..
 sudo -u plone_buildout bin/buildout
 ```
 
 ### Test your installation
-First, assuming you are at the `zeocluster` folder, you will need to start the zeoserver (this is the database process).
+First, assuming you are still at the `zeocluster` folder, you will need to start the zeoserver (this is the database process).
 ```
 sudo -u plone_daemon bin/zeoserver start
 ```
