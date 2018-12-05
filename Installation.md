@@ -61,6 +61,7 @@ sudo ./install.sh --target=/usr/local/Plone --build-python zeo
 where `--target` is the parameter used to specify the path to the installation folder, `--build-python` to add and build Python package in your system, this is optional if Python already exist and finally `zeo` is the option to install Plone as a Client-Server application. Plone requires Python2.7 to work. Run `./install.sh --help` to get the full list of the available parameters and their meaning.
 
 ### Install Baobab LIMS
+**1) Edit buildout.cfg**  
 
 In the new folder created `/usr/local/Plone` exists another folder named `zeocluster`. This folder contains `buildout.cfg` configuration file. Find in the configuration file, the section starting with `eggs=`, and add `baobab.lims` and `bika.lims` to the existing entries. Bika LIMS is a dependency that Baobab LIMS needs to function. Some of modules in Baobab LIMS reference modules in Bika LIMS. Here the `collective.fingerpointing` package is added for the audit log feature.
 ```
@@ -122,12 +123,15 @@ Add this line to `[versions]` section:
 collective.fingerpointing = 1.8
 ```
 Now save the file `buildout.cfg`.  
+
+**2) Edit `zopetoolkit-1-0-8-ztk-versions.cfg`** 
+ 
 Open this file `zopetoolkit-1-0-8-ztk-versions.cfg` and change this line as below and then save it:
 ```
 zc.lockfile = 1.4
 ```
 
-### Download Source Code
+**3) Download source code using `git clone`**  
 Now `cd` into the `src` directory in `zeocluster` and run these `git clone` commands from there:
 ```
 cd src
@@ -137,8 +141,20 @@ sudo -u plone_buildout git clone https://github.com/BaobabLims/graphite.theme.gi
 ```
 **Note:** The baobab.lims should be cloned from https://github.com/**BaobabPrecise**/baobab.lims.git .
 
-### Run buildout to compile source code and install dependencies
+**4) Run buildout to compile source code and install dependencies**  
 Run `bin/buildout`. Buildout will download and install all the declared dependencies.
 ```
 sudo -u plone_buildout bin/buildout
 ```
+
+### Test your installation
+First, assuming you are at the `zeocluster` folder, you will need to start the zeoserver (this is the database process).
+```
+sudo -u plone_daemon bin/zeoserver start
+```
+To start a Plone client in debug mode, run this command:
+```
+sudo -u plone_daemon bin/client1 fg
+```
+Note any error messages, and take corrective action if required.\
+In your preferred browser, firefox or google chrome, run `http://localhost:8081/` or `http://localhost:8082/` and start working with Baobab LIMS. Enjoy it!
