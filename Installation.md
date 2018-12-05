@@ -54,3 +54,11 @@ To continue the installation, in your terminal change directory into the folder 
 tar -xf Plone-4.3.11-r1-UnifiedInstaller.tgz
 cd Plone-4.3.11-r1-UnifiedInstaller
 ```
+After changing to the extracted folder in your terminal, and run this next command to install Plone:
+```
+sudo ./install.sh --target=/usr/local/Plone --build-python zeo
+```
+where `--target` is the parameter used to specify the path to the installation folder, `--build-python` to add and build Python package in your system, this is optional if Python already exist and finally `zeo` is the option to install Plone as a Client-Server application. Plone requires Python2.7 to work. Run `./install.sh --help` to get the full list of the available parameters and their meaning.
+
+### Install Baobab LIMS
+
