@@ -1,9 +1,9 @@
 
 
-## Plone Installation
+### Plone Installation
 Here we describe how to install Plone on Ubuntu Linux system. For an installation in a different operating system check the Plone online documentation, [here](http://docs.plone.org/4/en/manage/installing/installation.html). The installation process requires user to have root privileges and a basic knowledge with Linux command lines using a Terminal. If you are not familiar with UNIX operating system read this tutorial [Linux shell tutorial](http://linuxcommand.org/learning_the_shell.php). Please note that a single line must be complete at a time.
 
-## Plone dependencies
+### Plone dependencies
 Plone framework requires the installation of additional system packages. Without those packages available in your system Plone will not compile.
 ```Shell
 sudo apt-get install build-essential gcc python-dev git-core libffi-dev
@@ -24,10 +24,10 @@ sudo apt-get install zlib1g-dev libssl-dev libexpat1-dev libxslt1.1
 ```
 
 In Ubuntu 16.04 LTS x64 system, you can re-run these commands above to confirm the installed packages:
-> build-essential is already the newest version (12.1ubuntu2).
-> gcc is already the newest version (4:5.3.1-1ubuntu1).
-> libffi-dev is already the newest version (3.2.1-4).
-> git-core is already the newest version (1:2.7.4-0ubuntu1.6).
+> build-essential is already the newest version (12.1ubuntu2).\
+> gcc is already the newest version (4:5.3.1-1ubuntu1).\
+> libffi-dev is already the newest version (3.2.1-4).\
+> git-core is already the newest version (1:2.7.4-0ubuntu1.6).\
 > python-dev is already the newest version (2.7.12-1~16.04). 
 > autoconf is already the newest version (2.69-9).
 > libpcre3 is already the newest version (2:8.38-3.1).
@@ -45,4 +45,4 @@ In Ubuntu 16.04 LTS x64 system, you can re-run these commands above to confirm t
 > libxml2-dev is already the newest version (2.9.3+dfsg1-1ubuntu0.6).
 > libxslt1-dev is already the newest version (1.1.28-2.1ubuntu0.1).
 
-## Download Plone 4.3 Unified Installer
+### Download Plone 4.3 Unified Installer
