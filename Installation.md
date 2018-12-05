@@ -6,13 +6,13 @@ Here we describe how to install Plone on Ubuntu Linux system. For an installatio
 ## Plone dependencies
 Plone framework requires the installation of additional system packages. Without those packages available in your system Plone will not compile.
 
-`
+```
 sudo apt-get install build-essential gcc python-dev git-core libffi-dev
 sudo apt-get install libpcre3 libpcre3-dev autoconf libtool pkg-config
 sudo apt-get install zlib1g-dev libssl-dev libexpat1-dev libxslt1.1 libssl1.0-dev
 sudo apt-get install gnuplot libcairo2 libpango1.0-0 libgdk-pixbuf2.0-0
 sudo apt-get install libxml2-dev libxslt1-dev
-`
+```
 
 If you cannot install zlib1g-dev package, you can try to run this command:
 `sudo apt install zlib1g=1:1.2.8.dfsg-2ubuntu4`
