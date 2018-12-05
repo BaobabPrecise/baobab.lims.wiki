@@ -46,7 +46,7 @@ The product Baobab LIMS is implemented and tested with Plone 4.3.11, a version r
 ```
 wget --no-check-certificate https://launchpad.net/plone/4.3/4.3.11/+download/Plone-4.3.11-r1-UnifiedInstaller.tgz
 ```
-Depending in the option used for the download, the installer would be in the /home/<username>/ directory if this `wget` command has been done from your home directory. 
+Depending in the option used for the download, the installer would be in the `/home/<username>/` directory if this `wget` command has been done from your home directory. 
 
 ### Install Plone
 To continue the installation, in your terminal change directory into the folder containing the downloaded file then run the following command line to unpack the archive file.
