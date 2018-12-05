@@ -54,7 +54,7 @@ To continue the installation, in your terminal change directory into the folder 
 tar -xf Plone-4.3.11-r1-UnifiedInstaller.tgz
 cd Plone-4.3.11-r1-UnifiedInstaller
 ```
-After changing to the extracted folder in your terminal, and run this next command to install Plone:
+After changing to the extracted folder in your terminal, run this next command to install Plone:
 ```
 sudo ./install.sh --target=/usr/local/Plone --build-python zeo
 ```
