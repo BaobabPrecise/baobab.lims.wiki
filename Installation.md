@@ -126,9 +126,10 @@ zope-conf-additional +=
         audit-log-old-files 300
     </product-config>
 ```
-Add this line to `[versions]` section:
+Add these two lines to `[versions]` section:
 ```
 collective.fingerpointing = 1.8
+cairocffi = 0.9.0
 ```
 Now save the file `buildout.cfg`.  
 
