@@ -149,7 +149,8 @@ sudo -u plone_buildout git clone https://github.com/BaobabPrecise/baobab.lims.gi
 sudo -u plone_buildout git clone https://github.com/BaobabLims/graphite.theme.git
 ```
 **Note:** The baobab.lims should be cloned from **https://github.com/BaobabPrecise/baobab.lims.git** .
-\To make the export feature work, make sure to assign "write" permission on this folder "src/baobab.lims/baobab/lims/static/downloads/" to this group "plone_group" by running:
+\
+To make the export feature work, make sure to assign "write" permission on this folder "src/baobab.lims/baobab/lims/static/downloads/" to this group "plone_group" by running:
 ```
 sudo chmod g-s -R /usr/local/Plone/zeocluster/src/baobab.lims/baobab/lims/static/downloads/
 sudo chmod g+w -R /usr/local/Plone/zeocluster/src/baobab.lims/baobab/lims/static/downloads/
