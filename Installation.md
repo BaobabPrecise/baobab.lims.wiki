@@ -33,7 +33,7 @@ In Ubuntu 16.04 LTS x64 system, you can re-run these commands above to confirm t
 > pkg-config is already the newest version (0.29.1-0ubuntu1).
 >
 > libexpat1-dev is already the newest version (2.1.0-7ubuntu0.16.04.3).\
-> libssl-dev is already the newest version (1.0.2g-1ubuntu4.13).\
+> libssl-dev is already the newest version (1.0.2g-1ubuntu4.15).\
 > libxslt1.1 is already the newest version (1.1.28-2.1ubuntu0.1).\
 > zlib1g-dev is already the newest version (1:1.2.8.dfsg-2ubuntu4.1).
 > 
