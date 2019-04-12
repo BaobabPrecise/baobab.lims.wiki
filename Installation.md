@@ -40,7 +40,7 @@ In Ubuntu 16.04 LTS x64 system, you can re-run these commands above to confirm t
 > libcairo2 is already the newest version (1.14.6-1).\
 > libpango1.0-0 is already the newest version (1.38.1-1).\
 > gnuplot is already the newest version (4.6.6-3).\
-> libgdk-pixbuf2.0-0 is already the newest version (2.32.2-1ubuntu1.5).
+> libgdk-pixbuf2.0-0 is already the newest version (2.32.2-1ubuntu1.6).
 >
 > libxml2-dev is already the newest version (2.9.3+dfsg1-1ubuntu0.6).\
 > libxslt1-dev is already the newest version (1.1.28-2.1ubuntu0.1).
