@@ -127,7 +127,7 @@ zope-conf-additional +=
     </product-config>
 ```
 Add these two lines to `[versions]` section:
-```prolog
+```ruby
 collective.fingerpointing = 1.8
 cairocffi = 0.9.0
 ```
@@ -136,13 +136,13 @@ Now save the file `buildout.cfg`.
 **2) Edit `zopetoolkit-1-0-8-ztk-versions.cfg`** 
  
 Open this file `zopetoolkit-1-0-8-ztk-versions.cfg` and change this line as below and then save it:
-```prolog
+```ruby
 zc.lockfile = 1.4
 ```
 
 **3) Download source code using `git clone`**  
 Now move into the `src` directory in `zeocluster` and run these `git clone` commands from there:
-```prolog
+```ruby
 cd src
 sudo -u plone_buildout git clone https://github.com/BaobabLims/bika.lims.git
 sudo -u plone_buildout git clone https://github.com/BaobabPrecise/baobab.lims.git
