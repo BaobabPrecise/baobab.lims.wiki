@@ -127,7 +127,7 @@ zope-conf-additional +=
     </product-config>
 ```
 Add these two lines to `[versions]` section:
-```
+```prolog
 collective.fingerpointing = 1.8
 cairocffi = 0.9.0
 ```
@@ -136,13 +136,13 @@ Now save the file `buildout.cfg`.
 **2) Edit `zopetoolkit-1-0-8-ztk-versions.cfg`** 
  
 Open this file `zopetoolkit-1-0-8-ztk-versions.cfg` and change this line as below and then save it:
-```
+```prolog
 zc.lockfile = 1.4
 ```
 
 **3) Download source code using `git clone`**  
 Now move into the `src` directory in `zeocluster` and run these `git clone` commands from there:
-```
+```prolog
 cd src
 sudo -u plone_buildout git clone https://github.com/BaobabLims/bika.lims.git
 sudo -u plone_buildout git clone https://github.com/BaobabPrecise/baobab.lims.git
@@ -151,7 +151,7 @@ sudo -u plone_buildout git clone https://github.com/BaobabLims/graphite.theme.gi
 **Note:** The baobab.lims should be cloned from **https://github.com/BaobabPrecise/baobab.lims.git** .
 \
 To make the export feature work, make sure to assign "write" permission on this folder "src/baobab.lims/baobab/lims/static/downloads/" to this group "plone_group" by running:
-```
+```prolog
 sudo chmod g-s -R /usr/local/Plone/zeocluster/src/baobab.lims/baobab/lims/static/downloads/
 sudo chmod g+w -R /usr/local/Plone/zeocluster/src/baobab.lims/baobab/lims/static/downloads/
 ```
@@ -165,7 +165,7 @@ sudo -u plone_buildout bin/buildout
 
 ### Test your installation
 First, assuming you are still at the `zeocluster` folder, you will need to start the zeoserver (this is the database process).
-```
+```prolog
 sudo -u plone_daemon bin/zeoserver start
 ```
 To start a Plone client in debug and foreground mode, run this command:
@@ -174,7 +174,7 @@ sudo -u plone_daemon bin/client1 fg
 ```
 Note any error messages, and take corrective action if required.\
 Normally we start a Plone client in the background mode as a service by running this command:
-```
+```prolog
 sudo -u plone_daemon bin/client1 start
 ```
 \
