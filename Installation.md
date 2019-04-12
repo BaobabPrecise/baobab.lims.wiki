@@ -101,7 +101,7 @@ Add this line in the `[buildout]` section right before `extends =`:
 index = https://pypi.python.org/simple/
 ```
 Update `[client1]` and `[client2]` sections as below and change the port number if you want (e.g. 8081 or 8082):
-```
+```ruby
 [client1]
 <= client_base
 recipe = plone.recipe.zope2instance
