@@ -162,11 +162,15 @@ First, assuming you are still at the `zeocluster` folder, you will need to start
 ```
 sudo -u plone_daemon bin/zeoserver start
 ```
-To start a Plone client in debug mode, run this command:
+To start a Plone client in debug and foreground mode, run this command:
 ```
 sudo -u plone_daemon bin/client1 fg
 ```
 Note any error messages, and take corrective action if required.\
+Normally we start a Plone client in the background mode as a service by running this command:
+```
+sudo -u plone_daemon bin/client1 start
+```
 \
 In your preferred browser, firefox or google chrome, run `http://localhost:8081/` or `http://localhost:8082/` and start working with Baobab LIMS. Enjoy it!\
 \
