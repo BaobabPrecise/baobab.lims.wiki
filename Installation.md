@@ -5,7 +5,7 @@ Here we describe how to install Plone on Ubuntu Linux system. For an installatio
 
 ### Plone dependencies
 Plone framework requires the installation of additional system packages. Without those packages available in your system Plone will not compile.
-```bash
+```markdown
 sudo apt-get install build-essential gcc python-dev git-core libffi-dev
 sudo apt-get install libpcre3 libpcre3-dev autoconf libtool pkg-config
 sudo apt-get install zlib1g-dev libssl-dev libexpat1-dev libxslt1.1 libssl1.0-dev
@@ -101,7 +101,7 @@ Add this line in the `[buildout]` section right before `extends =`:
 index = https://pypi.python.org/simple/
 ```
 Update `[client1]` and `[client2]` sections as below and change the port number if you want (e.g. 8081 or 8082):
-```apache
+```perl
 [client1]
 <= client_base
 recipe = plone.recipe.zope2instance
