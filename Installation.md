@@ -128,8 +128,8 @@ zope-conf-additional +=
 ```
 Add these two lines to `[versions]` section:
 ```ruby
-Products.AdvancedQuery = 3.0.4
-cairocffi = 0.9.0
+_**Products.AdvancedQuery = 3.0.4**_
+_**cairocffi = 0.9.0**_
 collective.fingerpointing = 1.8
 ```
 Now save the file `buildout.cfg`.  
