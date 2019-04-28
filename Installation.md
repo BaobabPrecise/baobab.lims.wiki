@@ -33,14 +33,14 @@ In Ubuntu 16.04 LTS x64 system, you can re-run these commands above to confirm t
 > pkg-config is already the newest version (0.29.1-0ubuntu1).
 >
 > libexpat1-dev is already the newest version (2.1.0-7ubuntu0.16.04.3).\
-> libssl-dev is already the newest version (1.0.2g-1ubuntu4.15).\
+> **libssl-dev is already the newest version (1.0.2g-1ubuntu4.15).**\
 > **libxslt1.1 is already the newest version (1.1.28-2.1ubuntu0.2).**\
 > zlib1g-dev is already the newest version (1:1.2.8.dfsg-2ubuntu4.1).
 > 
 > libcairo2 is already the newest version (1.14.6-1).\
 > libpango1.0-0 is already the newest version (1.38.1-1).\
 > gnuplot is already the newest version (4.6.6-3).\
-> libgdk-pixbuf2.0-0 is already the newest version (2.32.2-1ubuntu1.6).
+> **libgdk-pixbuf2.0-0 is already the newest version (2.32.2-1ubuntu1.6).**
 >
 > libxml2-dev is already the newest version (2.9.3+dfsg1-1ubuntu0.6).\
 > **libxslt1-dev is already the newest version (1.1.28-2.1ubuntu0.2)**.
