@@ -127,11 +127,11 @@ zope-conf-additional +=
     </product-config>
 ```
 **Add these three lines to `[versions]` section:**
-**```ruby**
-**Products.AdvancedQuery = 3.0.4**
-**cairocffi = 0.9.0**
-**collective.fingerpointing = 1.8**
-**```**
+```ruby
+Products.AdvancedQuery = 3.0.4
+cairocffi = 0.9.0
+collective.fingerpointing = 1.8
+```
 Now save the file `buildout.cfg`.  
 
 **2) Edit `zopetoolkit-1-0-8-ztk-versions.cfg`** 
