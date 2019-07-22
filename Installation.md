@@ -32,7 +32,7 @@ In Ubuntu 16.04 LTS x64 system, you can re-run these commands above to confirm t
 > libtool is already the newest version (2.4.6-0.1).\
 > pkg-config is already the newest version (0.29.1-0ubuntu1).
 >
-> **_libexpat1-dev is already the newest version (2.1.0-7ubuntu0.16.04.4).**\
+> **_libexpat1-dev is already the newest version (2.1.0-7ubuntu0.16.04.4)_.**\
 > **_libssl-dev is already the newest version (1.0.2g-1ubuntu4.15)_.**\
 > **_libxslt1.1 is already the newest version (1.1.28-2.1ubuntu0.2)_.**\
 > zlib1g-dev is already the newest version (1:1.2.8.dfsg-2ubuntu4.1).
